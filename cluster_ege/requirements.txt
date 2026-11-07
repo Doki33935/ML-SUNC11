@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+openpyxl
+xlrd
+ipykernel
+nbformat
+nbclient
